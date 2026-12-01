@@ -17,6 +17,10 @@ import {
 } from "lucide-react";
 
 const DEFAULT_INQUIRY_VALUE = "Wholesale Supply";
+const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
+const WEB3FORMS_ACCESS_KEY =
+  process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY ??
+  "809672dc-6dc3-477b-840c-45b20b8d2d6d";
 
 export default function ContactPageShell() {
   const t = useTranslations("contact");
@@ -32,13 +36,44 @@ export default function ContactPageShell() {
 
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
+    setErrorMessage(null);
 
-    setTimeout(() => {
-      setLoading(false);
+    try {
+      const response = await fetch(WEB3FORMS_ENDPOINT, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: `New Inquiry (${formData.inquiryType}) from ${formData.name} — ${siteConfig.brandName}`,
+          from_name: `${siteConfig.brandName} Contact Form`,
+          replyto: formData.email,
+          name: formData.name,
+          email: formData.email,
+          company: formData.company || "N/A",
+          phone: formData.phone || "N/A",
+          inquiry_type: formData.inquiryType,
+          message: formData.message,
+          botcheck: "",
+        }),
+      });
+
+      const result = (await response.json()) as {
+        success?: boolean;
+        message?: string;
+      };
+
+      if (!response.ok || !result.success) {
+        throw new Error(result.message || "Failed to send message.");
+      }
+
       setSubmitted(true);
       setFormData({
         name: "",
@@ -48,7 +83,15 @@ export default function ContactPageShell() {
         inquiryType: DEFAULT_INQUIRY_VALUE,
         message: "",
       });
-    }, 1200);
+    } catch (err) {
+      setErrorMessage(
+        err instanceof Error
+          ? err.message
+          : "Something went wrong. Please try again or email us directly."
+      );
+    } finally {
+      setLoading(false);
+    }
   };
 
   const handleInputChange = (
@@ -289,6 +332,15 @@ export default function ContactPageShell() {
                             className="w-full p-4 rounded-lg bg-background border border-border focus:border-rose/50 outline-none text-sm transition-colors resize-none"
                           />
                         </div>
+
+                        {errorMessage ? (
+                          <div
+                            role="alert"
+                            className="p-3.5 rounded-lg bg-red-500/10 border border-red-500/30 text-red-600 dark:text-red-400 text-sm"
+                          >
+                            {errorMessage}
+                          </div>
+                        ) : null}
 
                         <button
                           type="submit"
