@@ -63,14 +63,23 @@ export default function BlogPostHeader({
             {readingTime} {t.minRead}
           </span>
         </div>
-        <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden border border-border shadow-lg mt-8 bg-muted">
+        <div className="relative aspect-[4/3] md:aspect-[16/9] w-full rounded-2xl overflow-hidden border border-border shadow-lg mt-8 bg-muted">
+          {/* Blurred copy fills the frame; the real photo is shown whole on top. */}
+          <Image
+            src={image}
+            alt=""
+            aria-hidden
+            fill
+            sizes="(max-width: 1200px) 100vw, 1200px"
+            className="object-cover scale-110 blur-2xl opacity-60"
+          />
           <Image
             src={image}
             alt={title}
             fill
             sizes="(max-width: 1200px) 100vw, 1200px"
             priority
-            className="object-cover"
+            className="object-contain"
           />
         </div>
       </header>

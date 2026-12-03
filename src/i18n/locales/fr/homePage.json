@@ -23,7 +23,17 @@
     { "title": "Eau de fleur d'oranger", "description": "Eau florale pour le visage, les rituels spa et les parfums." },
     { "title": "Poudre de nila bleue", "description": "Poudre d'indigo traditionnelle pour masques, gommages et éclat." },
     { "title": "Poudre de sidr", "description": "Poudre de feuilles de sidr pour lavages capillaires et soins doux." },
-    { "title": "Poudre d'aker fassi", "description": "Pigment à base de rose pour blush, henné et maquillage." }
+    { "title": "Poudre d'aker fassi", "description": "Pigment à base de rose pour blush, henné et maquillage." },
+    { "title": "Gel douche à la fleur d'oranger", "description": "Gel douche doux à l'eau de fleur d'oranger et à l'huile d'argan, en vrac ou en marque blanche." },
+    { "title": "Sérum huile argan & figue de Barbarie", "description": "Sérum huile léger associant argan et figue de Barbarie pour les soins premium." },
+    { "title": "Crème de jour anti-âge à l'argan", "description": "Crème de jour hydratante à l'huile d'argan, au karité et à l'acide hyaluronique." },
+    { "title": "Crème de nuit anti-rides figue de Barbarie", "description": "Crème de nuit riche à l'huile de figue de Barbarie, à l'argan et aux peptides." },
+    { "title": "Lait corporel à l'huile d'argan", "description": "Lait corps léger à absorption rapide, à l'argan et à l'eau de fleur d'oranger." },
+    { "title": "Après-shampooing à l'huile d'argan", "description": "Après-shampooing qui démêle, discipline les frisottis et apporte de la brillance." },
+    { "title": "Safran de Taliouine", "description": "Pistils de safran pur cueillis à la main à Taliouine, pour l'alimentaire et la cosmétique." },
+    { "title": "Khôl marocain", "description": "Khôl traditionnel sans plomb en pots mkahla ou applicateurs." },
+    { "title": "Gommage pieds argan & menthe", "description": "Gommage au sel, à l'huile d'argan et à la menthe pour talons rugueux." },
+    { "title": "Baume à lèvres à l'argan", "description": "Baume nourrissant à l'huile d'argan, à la cire d'abeille et au karité." }
   ],
   "buyTitle": "Trois façons d'acheter chez nous",
   "buyIntro": "Que vous ayez besoin de matières premières en vrac ou de produits finis prêts à la vente, nous avons une option adaptée à votre activité.",

@@ -16,6 +16,7 @@ import { useTranslations } from "@/i18n/useTranslations";
 import { useLocale } from "@/context/LocaleContext";
 import { getWhatsAppUrl } from "@/config/siteConfig";
 import { homeImages } from "@/components/home/homeImages";
+import { siteImages } from "@/config/siteImages";
 import { localizedPathForLocale } from "@/lib/localeCatalog";
 
 const PRODUCT_IMAGES: Record<string, string> = {
@@ -28,6 +29,16 @@ const PRODUCT_IMAGES: Record<string, string> = {
   "black-soap": homeImages.blackSoap.src,
   "ghassoul-clay": homeImages.ghassoulClay.src,
   "sidr-powder": homeImages.sidrPowder.src,
+  "orange-blossom-shower-gel": siteImages.catalog.orangeBlossomShowerGel.src,
+  "argan-face-serum-oil": siteImages.catalog.arganFaceSerumOil.src,
+  "argan-anti-aging-cream": siteImages.catalog.arganAntiAgingCream.src,
+  "prickly-pear-anti-wrinkle-cream": siteImages.catalog.pricklyPearAntiWrinkleCream.src,
+  "argan-body-milk": siteImages.catalog.arganBodyMilk.src,
+  "argan-oil-conditioner": siteImages.catalog.arganOilConditioner.src,
+  "taliouine-saffron": siteImages.catalog.taliouineSaffron.src,
+  "moroccan-kohl": siteImages.catalog.moroccanKohl.src,
+  "argan-foot-scrub": siteImages.catalog.arganFootScrub.src,
+  "argan-lip-balm": siteImages.catalog.arganLipBalm.src,
 };
 
 const WHY_ICONS = [HandHeart, BadgeCheck, Package, ClipboardList, Truck];
@@ -78,7 +89,11 @@ export default function ProductsPageContent() {
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                         className="object-cover group-hover:scale-103 transition-transform duration-700"
                       />
-                    ) : null}
+                    ) : (
+                      <span className="absolute inset-0 flex items-center justify-center text-sm font-light text-muted-foreground/60">
+                        {locale === "fr" ? "Photo bientôt disponible" : locale === "ar" ? "الصورة قريباً" : "Photo coming soon"}
+                      </span>
+                    )}
                   </Link>
                   <div className="p-6 flex flex-col flex-grow">
                     <Link href={productUrl}>

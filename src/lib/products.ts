@@ -1,5 +1,6 @@
 import { siteImages, type SiteImage } from "@/config/siteImages";
 import type { SiteLocale } from "@/i18n/locale";
+import { FINISHED_PRODUCTS } from "@/lib/productsFinished";
 
 export interface ProductLocalizedData {
   title: string;
@@ -39,8 +40,9 @@ export interface ProductLocalizedData {
 export interface ProductCatalogItem {
   slug: string;
   sku: string;
-  category: "oils" | "soaps-clays" | "waters" | "powders";
-  image: SiteImage;
+  category: "oils" | "soaps-clays" | "waters" | "powders" | "skincare" | "body-hair" | "spices" | "makeup";
+  /** Optional: products without a photo yet show a neutral placeholder. */
+  image?: SiteImage;
   inciName: string;
   casNumber?: string;
   hsCode?: string;
@@ -2433,7 +2435,8 @@ export const PRODUCTS_CATALOG: ProductCatalogItem[] = [
         ]
       }
     }
-  }
+  },
+  ...FINISHED_PRODUCTS,
 ];
 
 export function getAllProducts(locale: SiteLocale = "en"): Array<ProductCatalogItem & ProductLocalizedData> {

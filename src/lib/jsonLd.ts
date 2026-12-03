@@ -135,7 +135,7 @@ export function buildServiceSchema(options: {
 export function buildProductSchema(options: {
   name: string;
   description: string;
-  image: string;
+  image?: string;
   url: string;
   sku?: string;
   category?: string;

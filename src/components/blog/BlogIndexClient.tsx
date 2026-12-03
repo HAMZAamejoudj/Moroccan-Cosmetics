@@ -63,10 +63,10 @@ export default function BlogIndexClient({ posts }: BlogIndexClientProps) {
                   isVisible ? "flex" : "hidden"
                 }`}
               >
-                {/* Image Container 16:10 */}
+                {/* Image Container (square, so product photos are not cropped) */}
                 <Link
                   href={`/blog/${post.slug}/`}
-                  className="relative aspect-[16/10] w-full overflow-hidden bg-muted block shrink-0"
+                  className="relative aspect-square w-full overflow-hidden bg-muted block shrink-0"
                 >
                   <Image
                     src={post.image}

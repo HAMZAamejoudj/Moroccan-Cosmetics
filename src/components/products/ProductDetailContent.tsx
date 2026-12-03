@@ -308,6 +308,139 @@ const PRODUCT_GUIDES: Record<string, ProductGuideLink> = {
     },
     readTime: "4 min read",
   },
+  "orange-blossom-shower-gel": {
+    slug: "moroccan-hammam-routine-at-home",
+    badge: {
+      en: "Hammam Ritual Guide",
+      fr: "Guide rituel hammam",
+      ar: "دليل طقوس الحمّام",
+    },
+    title: {
+      en: "How to Do a Moroccan Hammam Routine at Home",
+      fr: "Rituel hammam marocain à la maison : étape par étape",
+      ar: "كيف تقومون بروتين الحمّام المغربي في البيت",
+    },
+    desc: {
+      en: "Steam, black soap, kessa glove, shower gel, conditioner and body milk: the 7-step Moroccan ritual.",
+      fr: "Vapeur, savon noir, gant kessa, gel douche, après-shampooing et lait corporel : le rituel en 7 étapes.",
+      ar: "البخار والصابون البلدي والكيس وجل الاستحمام والبلسم وحليب الجسم: الطقس المغربي في 7 خطوات.",
+    },
+    readTime: "4 min read",
+  },
+  "argan-face-serum-oil": {
+    slug: "argan-oil-vs-prickly-pear-seed-oil",
+    badge: {
+      en: "Face Oil Comparison",
+      fr: "Comparatif huiles visage",
+      ar: "مقارنة زيوت الوجه",
+    },
+    title: {
+      en: "Argan Oil vs Prickly Pear Seed Oil: Which Is Better for Your Face?",
+      fr: "Huile d'argan ou huile de figue de Barbarie : laquelle choisir ?",
+      ar: "زيت الأركان أم زيت التين الشوكي: أيهما أفضل للوجه؟",
+    },
+    desc: {
+      en: "Texture, skin types, yield and price of Morocco's two famous face oils, and why brands blend them.",
+      fr: "Texture, types de peau, rendement et prix des deux huiles phares du Maroc, et pourquoi les marques les associent.",
+      ar: "القوام وأنواع البشرة والمردود والسعر لأشهر زيتين مغربيين، ولماذا تمزجهما العلامات.",
+    },
+    readTime: "5 min read",
+  },
+  "argan-anti-aging-cream": {
+    slug: "anti-aging-vs-anti-wrinkle-cream",
+    badge: {
+      en: "Skincare Routine Guide",
+      fr: "Guide routine soin",
+      ar: "دليل روتين العناية",
+    },
+    title: {
+      en: "Anti-Aging vs Anti-Wrinkle Cream: What's the Difference?",
+      fr: "Crème anti-âge ou anti-rides : quelle différence ?",
+      ar: "الكريم المضاد للشيخوخة أم المضاد للتجاعيد: ما الفرق؟",
+    },
+    desc: {
+      en: "What each cream does, when to use it, key ingredients and a simple day-and-night routine.",
+      fr: "Le rôle de chaque crème, quand l'utiliser, les ingrédients clés et une routine jour-nuit simple.",
+      ar: "دور كل كريم ومتى يُستعمل وأهم المكونات وروتين بسيط للنهار والليل.",
+    },
+    readTime: "4 min read",
+  },
+  "prickly-pear-anti-wrinkle-cream": {
+    slug: "anti-aging-vs-anti-wrinkle-cream",
+    badge: {
+      en: "Skincare Routine Guide",
+      fr: "Guide routine soin",
+      ar: "دليل روتين العناية",
+    },
+    title: {
+      en: "Anti-Aging vs Anti-Wrinkle Cream: What's the Difference?",
+      fr: "Crème anti-âge ou anti-rides : quelle différence ?",
+      ar: "الكريم المضاد للشيخوخة أم المضاد للتجاعيد: ما الفرق؟",
+    },
+    desc: {
+      en: "What each cream does, when to use it, key ingredients and a simple day-and-night routine.",
+      fr: "Le rôle de chaque crème, quand l'utiliser, les ingrédients clés et une routine jour-nuit simple.",
+      ar: "دور كل كريم ومتى يُستعمل وأهم المكونات وروتين بسيط للنهار والليل.",
+    },
+    readTime: "4 min read",
+  },
+  "argan-body-milk": {
+    slug: "moroccan-hammam-routine-at-home",
+    badge: {
+      en: "Hammam Ritual Guide",
+      fr: "Guide rituel hammam",
+      ar: "دليل طقوس الحمّام",
+    },
+    title: {
+      en: "How to Do a Moroccan Hammam Routine at Home",
+      fr: "Rituel hammam marocain à la maison : étape par étape",
+      ar: "كيف تقومون بروتين الحمّام المغربي في البيت",
+    },
+    desc: {
+      en: "Steam, black soap, kessa glove, shower gel, conditioner and body milk: the 7-step Moroccan ritual.",
+      fr: "Vapeur, savon noir, gant kessa, gel douche, après-shampooing et lait corporel : le rituel en 7 étapes.",
+      ar: "البخار والصابون البلدي والكيس وجل الاستحمام والبلسم وحليب الجسم: الطقس المغربي في 7 خطوات.",
+    },
+    readTime: "4 min read",
+  },
+  "argan-oil-conditioner": {
+    slug: "moroccan-hammam-routine-at-home",
+    badge: {
+      en: "Hammam Ritual Guide",
+      fr: "Guide rituel hammam",
+      ar: "دليل طقوس الحمّام",
+    },
+    title: {
+      en: "How to Do a Moroccan Hammam Routine at Home",
+      fr: "Rituel hammam marocain à la maison : étape par étape",
+      ar: "كيف تقومون بروتين الحمّام المغربي في البيت",
+    },
+    desc: {
+      en: "Steam, black soap, kessa glove, shower gel, conditioner and body milk: the 7-step Moroccan ritual.",
+      fr: "Vapeur, savon noir, gant kessa, gel douche, après-shampooing et lait corporel : le rituel en 7 étapes.",
+      ar: "البخار والصابون البلدي والكيس وجل الاستحمام والبلسم وحليب الجسم: الطقس المغربي في 7 خطوات.",
+    },
+    readTime: "4 min read",
+  },
+  "taliouine-saffron": {
+    slug: "how-to-tell-real-saffron-from-fake",
+    badge: {
+      en: "Saffron Buyer's Guide",
+      fr: "Guide d'achat du safran",
+      ar: "دليل شراء الزعفران",
+    },
+    title: {
+      en: "How to Tell Real Saffron from Fake: 5 Simple Tests",
+      fr: "Comment reconnaître le vrai safran : 5 tests simples",
+      ar: "كيف تميّزون الزعفران الحر من المغشوش: 5 اختبارات بسيطة",
+    },
+    desc: {
+      en: "Water, smell, touch, taste and price tests, plus what to check (ISO 3632, origin) when buying saffron in bulk.",
+      fr: "Tests de l'eau, de l'odeur, du toucher, du goût et du prix, et les points à vérifier (ISO 3632, origine) en gros.",
+      ar: "اختبارات الماء والرائحة واللمس والذوق والسعر، وما يجب التحقق منه (ISO 3632، المنشأ) عند الشراء بالجملة.",
+    },
+    readTime: "5 min read",
+  },
 };
 
 export default function ProductDetailContent({ product, relatedProducts, locale }: Props) {
@@ -359,15 +492,21 @@ export default function ProductDetailContent({ product, relatedProducts, locale 
             {/* Left: Image Showcase */}
             <div className="lg:col-span-5 flex flex-col gap-4">
               <div className="relative aspect-square w-full rounded-3xl overflow-hidden bg-muted border border-border shadow-md group">
-                <Image
-                  src={product.image.src}
-                  alt={product.title}
-                  width={product.image.width}
-                  height={product.image.height}
-                  priority
-                  sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="w-full h-full object-cover group-hover:scale-103 transition-transform duration-700"
-                />
+                {product.image ? (
+                  <Image
+                    src={product.image.src}
+                    alt={product.title}
+                    width={product.image.width}
+                    height={product.image.height}
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 40vw"
+                    className="w-full h-full object-cover group-hover:scale-103 transition-transform duration-700"
+                  />
+                ) : (
+                  <div className="w-full h-full flex items-center justify-center text-muted-foreground/60 text-sm font-light">
+                  {locale === "fr" ? "Photo bientôt disponible" : locale === "ar" ? "الصورة قريباً" : "Photo coming soon"}
+                </div>
+                )}
               </div>
 
               {/* Trust Indicators */}
@@ -835,14 +974,16 @@ export default function ProductDetailContent({ product, relatedProducts, locale 
                     href={localizedPathForLocale(`/products/${rel.slug}`, locale)}
                     className="relative aspect-square w-full overflow-hidden bg-muted group block"
                   >
-                    <Image
-                      src={rel.image.src}
-                      alt={rel.title}
-                      width={rel.image.width}
-                      height={rel.image.height}
-                      loading="lazy"
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    />
+                    {rel.image ? (
+                      <Image
+                        src={rel.image.src}
+                        alt={rel.title}
+                        width={rel.image.width}
+                        height={rel.image.height}
+                        loading="lazy"
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      />
+                    ) : null}
                   </Link>
                   <div className="p-6 flex flex-col flex-grow">
                     <span className="text-xs uppercase font-semibold text-rose mb-1">

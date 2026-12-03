@@ -116,7 +116,7 @@ export default function BlogPostArticle({ en, fr, ar, related }: BlogPostArticle
                   >
                     <Link
                       href={`/blog/${rel.slug}/`}
-                      className="relative aspect-[16/10] w-full overflow-hidden bg-muted block"
+                      className="relative aspect-square w-full overflow-hidden bg-muted block"
                     >
                       <Image
                         src={rel.image}

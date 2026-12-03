@@ -148,6 +148,116 @@
         "Gentle botanical cleanser",
         "Suitable for sensitive skin and hair"
       ]
+    },
+    {
+      "id": "orange-blossom-shower-gel",
+      "waMessage": "Hello Morocco Cosmetic! I am interested in Orange Blossom Shower Gel in bulk or private label.",
+      "title": "Orange Blossom Shower Gel",
+      "description": "A mild, fresh-scented shower gel with Moroccan orange blossom water and a touch of argan oil, for daily use on all skin types. For private label, we can adapt the base (including a sulfate-free version), the scent strength, the colour and the bottle, and fill it in retail, refill or 5 L bulk formats.",
+      "highlights": [
+        "Gentle Daily Cleansing",
+        "Authentic Orange Blossom Scent",
+        "Soft Skin After Rinsing"
+      ]
+    },
+    {
+      "id": "argan-face-serum-oil",
+      "waMessage": "Hello Morocco Cosmetic! I am interested in the Argan & Prickly Pear Face Serum Oil in bulk or private label.",
+      "title": "Argan & Prickly Pear Face Serum Oil",
+      "description": "A dry-touch facial serum oil that blends Moroccan argan oil with rare prickly pear seed oil, both naturally rich in vitamin E and fatty acids. We can adjust the ratio of the two oils, add a natural fragrance or keep it fragrance-free for sensitive-skin lines, and fill it in glass dropper bottles under your brand.",
+      "highlights": [
+        "Nourishes Dry & Mature Skin",
+        "Light, Fast-Absorbing Texture",
+        "Rich in Vitamin E"
+      ]
+    },
+    {
+      "id": "argan-anti-aging-cream",
+      "waMessage": "Hello Morocco Cosmetic! I am interested in the Argan Anti-Aging Day Cream in bulk or private label.",
+      "title": "Argan Anti-Aging Day Cream",
+      "description": "A daily anti-aging face cream built on Moroccan argan oil, shea butter and hyaluronic acid to keep mature skin hydrated, supple and radiant. For private label, actives, fragrance, texture and packaging can all be adjusted, with samples sent before production.",
+      "highlights": [
+        "Deep Daily Hydration",
+        "Smoother, Radiant Look",
+        "Barrier Support"
+      ]
+    },
+    {
+      "id": "prickly-pear-anti-wrinkle-cream",
+      "waMessage": "Hello Morocco Cosmetic! I am interested in the Prickly Pear Anti-Wrinkle Night Cream in bulk or private label.",
+      "title": "Prickly Pear Anti-Wrinkle Night Cream",
+      "description": "A rich night cream with Moroccan prickly pear seed oil, argan oil and peptides that softens the look of fine lines while skin rests. The cream is lightly fragranced and can be produced fully fragrance-free. Actives, texture and packaging can be adapted for your brand.",
+      "highlights": [
+        "Softens the Look of Wrinkles",
+        "Rich Overnight Nourishment",
+        "Prized Moroccan Oil"
+      ]
+    },
+    {
+      "id": "argan-body-milk",
+      "waMessage": "Hello Morocco Cosmetic! I am interested in Argan Oil Body Milk in bulk or private label.",
+      "title": "Argan Oil Body Milk",
+      "description": "A light, fluid body milk with Moroccan argan oil and orange blossom water that hydrates skin after the shower and absorbs in seconds. We supply it in retail pump bottles for brands and in bulk containers for spas, hammams and hotels, with a fragrance-free option for sensitive skin.",
+      "highlights": [
+        "Everyday Hydration",
+        "Absorbs in Seconds",
+        "Softens Rough Areas"
+      ]
+    },
+    {
+      "id": "argan-oil-conditioner",
+      "waMessage": "Hello Morocco Cosmetic! I am interested in Argan Oil Hair Conditioner in bulk or private label.",
+      "title": "Argan Oil Hair Conditioner",
+      "description": "A rinse-out conditioner with Moroccan argan oil that detangles, smooths frizz and leaves dry, coloured or curly hair soft and shiny. We can produce a matching argan shampoo and hair oil so your private label hair range is complete, in salon and retail sizes.",
+      "highlights": [
+        "Easy Detangling",
+        "Less Frizz, More Shine",
+        "For Dry, Coloured & Curly Hair"
+      ]
+    },
+    {
+      "id": "taliouine-saffron",
+      "waMessage": "Hello Morocco Cosmetic! I am interested in Moroccan Taliouine Saffron in bulk or private label.",
+      "title": "Moroccan Taliouine Saffron",
+      "description": "Pure saffron threads (Crocus sativus stigmas) hand-picked in Taliouine, supplied in bulk or in branded jars for food, tea and cosmetics. Quality is assessed by colouring strength (crocin), bitterness (picrocrocin) and aroma (safranal) according to ISO 3632. Besides cooking and tea, saffron is infused into oils and waters for brightening masks, creams and soaps.",
+      "highlights": [
+        "100% Pure Stigmas",
+        "Protected Origin",
+        "Deep Colour & Aroma"
+      ]
+    },
+    {
+      "id": "moroccan-kohl",
+      "waMessage": "Hello Morocco Cosmetic! I am interested in Moroccan Kohl in bulk or private label.",
+      "title": "Traditional Moroccan Kohl (Lead-Free)",
+      "description": "A fine, deep-black kohl powder inspired by Moroccan tradition, made with a lead-free formula and supplied loose, in traditional mkahla pots or in modern applicators. We supply the powder in bulk for brands and in finished retail formats under your label: traditional pots with applicator, glass vials or gift sets.",
+      "highlights": [
+        "Deep Black Colour",
+        "Lead-Free Formula",
+        "Authentic Moroccan Ritual"
+      ]
+    },
+    {
+      "id": "argan-foot-scrub",
+      "waMessage": "Hello Morocco Cosmetic! I am interested in the Argan & Mint Foot Scrub in bulk or private label.",
+      "title": "Argan & Mint Foot Scrub",
+      "description": "An exfoliating foot scrub with salt, ground apricot kernels, argan oil and peppermint that smooths rough heels and leaves feet soft and refreshed. It is a strong seller in spa and pedicure menus, hammam kits and foot-care ranges. Scent, grain size and jar can be adapted for your brand.",
+      "highlights": [
+        "Smooths Rough Heels",
+        "Softens with Argan Oil",
+        "Cooling Peppermint"
+      ]
+    },
+    {
+      "id": "argan-lip-balm",
+      "waMessage": "Hello Morocco Cosmetic! I am interested in Argan Oil Lip Balm in bulk or private label.",
+      "title": "Argan Oil Lip Balm",
+      "description": "A nourishing lip balm made with Moroccan argan oil, beeswax and shea butter that softens and protects dry, chapped lips. It is a popular add-on product for checkout counters, gift boxes and hotel amenities, and a simple first product for a new private label brand.",
+      "highlights": [
+        "Soothes Chapped Lips",
+        "Light Protective Layer",
+        "Smooth, Non-Sticky"
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 import { MapPin } from "lucide-react";
 import { useTranslations } from "@/i18n/useTranslations";
-import { MOROCCO_MAP_PATH } from "@/components/about/moroccoMapPath";
+import MoroccoFactoryMap from "@/components/about/MoroccoFactoryMap";
 
 export default function AboutHeroVisual() {
   const t = useTranslations("about");
@@ -26,26 +26,8 @@ export default function AboutHeroVisual() {
         </div>
 
         <div className="flex flex-col shrink-0 items-center gap-6">
-          <div className="relative w-full max-w-[280px] sm:max-w-[380px] lg:max-w-[420px]">
-            <svg
-              viewBox="0 0 1024 1024"
-              className="w-full h-auto text-rose/80"
-              fill="currentColor"
-              aria-label={t.mapAlt}
-            >
-              <g transform="translate(0,1024) scale(0.1,-0.1)">
-                <path d={MOROCCO_MAP_PATH} />
-              </g>
-            </svg>
-            <div
-              className="absolute top-[42%] left-[44%] -translate-x-1/2 -translate-y-1/2 flex flex-col items-center"
-              aria-label={t.visualCity}
-            >
-              <span
-                className="inline-flex h-3.5 w-3.5 sm:h-4 sm:w-4 rounded-full border-2 border-white bg-white/25 shadow-sm"
-                aria-hidden
-              />
-            </div>
+          <div className="relative w-full max-w-[300px] sm:max-w-[400px] lg:max-w-[440px]">
+            <MoroccoFactoryMap ariaLabel={t.mapAlt} />
           </div>
 
           <p className="inline-flex items-center gap-2 text-base font-medium text-foreground">

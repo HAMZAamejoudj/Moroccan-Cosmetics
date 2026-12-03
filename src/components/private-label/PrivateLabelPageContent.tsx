@@ -114,15 +114,15 @@ const MANUFACTURE_CATEGORY_META: Record<
 
 > = {
 
-  pureOils: { icon: Droplets, image: m.pureOils },
+  pureOils: { icon: Droplets, image: siteImages.benefitsGallery.arganBottles.src },
 
-  blackSoap: { icon: Droplets, image: m.blackSoap },
+  blackSoap: { icon: Droplets, image: siteImages.catalog.blackSoap.src },
 
-  ghassoulClay: { icon: Mountain, image: m.ghassoulClay },
+  ghassoulClay: { icon: Mountain, image: siteImages.catalog.ghassoulClay.src },
 
-  floralWaters: { icon: Flower2, image: m.floralWaters },
+  floralWaters: { icon: Flower2, image: siteImages.catalog.roseWater.src },
 
-  botanicalPowders: { icon: Package, image: m.botanicalPowders },
+  botanicalPowders: { icon: Package, image: siteImages.catalog.nilaPowder.src },
 
   hammamKits: { icon: Gift, image: m.hammamKits },
 
@@ -749,7 +749,7 @@ export default function PrivateLabelPageContent() {
 
               >
 
-                <div className="relative aspect-[16/10] w-full overflow-hidden bg-muted">
+                <div className="relative aspect-square w-full overflow-hidden bg-muted">
 
                   <Image
 

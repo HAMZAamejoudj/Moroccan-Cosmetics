@@ -116,29 +116,29 @@ export default function BenefitsPageShell() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
               <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-sm border border-border">
                 <Image
-                  src={siteImages.manufacture.pureOils}
-                  alt="Moroccan pure oils manufacturing"
+                  src={siteImages.benefitsGallery.arganBottles.src}
+                  alt={siteImages.benefitsGallery.arganBottles.alt}
                   fill
                   sizes="(max-width: 768px) 100vw, 33vw"
-                  className="object-cover hover:scale-105 transition-transform duration-700"
+                  className="object-cover object-center hover:scale-105 transition-transform duration-700"
                 />
               </div>
               <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-sm border border-border">
                 <Image
-                  src={siteImages.manufacture.blackSoap}
-                  alt="Moroccan black soap production"
+                  src={siteImages.benefitsGallery.ibcContainer.src}
+                  alt={siteImages.benefitsGallery.ibcContainer.alt}
                   fill
                   sizes="(max-width: 768px) 100vw, 33vw"
-                  className="object-cover hover:scale-105 transition-transform duration-700"
+                  className="object-cover object-[center_60%] hover:scale-105 transition-transform duration-700"
                 />
               </div>
               <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-sm border border-border">
                 <Image
-                  src={siteImages.manufacture.botanicalPowders}
-                  alt="Moroccan botanical powders"
+                  src={siteImages.benefitsGallery.palletShipment.src}
+                  alt={siteImages.benefitsGallery.palletShipment.alt}
                   fill
                   sizes="(max-width: 768px) 100vw, 33vw"
-                  className="object-cover hover:scale-105 transition-transform duration-700"
+                  className="object-cover object-[center_55%] hover:scale-105 transition-transform duration-700"
                 />
               </div>
             </div>

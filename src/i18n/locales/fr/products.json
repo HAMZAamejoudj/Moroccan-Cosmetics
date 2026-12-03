@@ -148,6 +148,116 @@
         "Nettoyant botanique doux",
         "Adapté aux peaux et cheveux sensibles"
       ]
+    },
+    {
+      "id": "orange-blossom-shower-gel",
+      "waMessage": "Bonjour Morocco Cosmetic ! Je suis intéressé(e) par le gel douche à la fleur d'oranger en gros ou en marque blanche.",
+      "title": "Gel douche à la fleur d'oranger",
+      "description": "Un gel douche doux au parfum frais, à l'eau de fleur d'oranger du Maroc et à l'huile d'argan, pour un usage quotidien sur tous types de peau. En marque blanche, nous adaptons la base (y compris une version sans sulfates), l'intensité du parfum, la couleur et le flacon, en formats détail, recharge ou vrac de 5 L.",
+      "highlights": [
+        "Nettoyage doux au quotidien",
+        "Parfum authentique de fleur d'oranger",
+        "Peau douce après rinçage"
+      ]
+    },
+    {
+      "id": "argan-face-serum-oil",
+      "waMessage": "Bonjour Morocco Cosmetic ! Je suis intéressé(e) par le sérum huile argan & figue de Barbarie en gros ou en marque blanche.",
+      "title": "Sérum huile visage argan & figue de Barbarie",
+      "description": "Un sérum huile au toucher sec qui associe l'huile d'argan marocaine et la rare huile de figue de Barbarie, naturellement riches en vitamine E et en acides gras. Nous ajustons la proportion des deux huiles, ajoutons un parfum naturel ou gardons une version sans parfum pour les peaux sensibles, et conditionnons en flacons compte-gouttes à votre marque.",
+      "highlights": [
+        "Nourrit les peaux sèches et matures",
+        "Texture légère, absorption rapide",
+        "Riche en vitamine E"
+      ]
+    },
+    {
+      "id": "argan-anti-aging-cream",
+      "waMessage": "Bonjour Morocco Cosmetic ! Je suis intéressé(e) par la crème de jour anti-âge à l'argan en gros ou en marque blanche.",
+      "title": "Crème de jour anti-âge à l'argan",
+      "description": "Une crème anti-âge quotidienne à l'huile d'argan marocaine, au beurre de karité et à l'acide hyaluronique, pour une peau mature hydratée, souple et lumineuse. En marque blanche, actifs, parfum, texture et emballage sont ajustables, avec échantillons avant production.",
+      "highlights": [
+        "Hydratation quotidienne",
+        "Peau plus lisse et lumineuse",
+        "Soutien de la barrière cutanée"
+      ]
+    },
+    {
+      "id": "prickly-pear-anti-wrinkle-cream",
+      "waMessage": "Bonjour Morocco Cosmetic ! Je suis intéressé(e) par la crème de nuit anti-rides à la figue de Barbarie en gros ou en marque blanche.",
+      "title": "Crème de nuit anti-rides à la figue de Barbarie",
+      "description": "Une crème de nuit riche à l'huile de pépins de figue de Barbarie, à l'argan et aux peptides, qui atténue l'apparence des ridules pendant le repos de la peau. Légèrement parfumée, elle peut être produite sans parfum. Actifs, texture et emballage s'adaptent à votre marque.",
+      "highlights": [
+        "Atténue l'apparence des rides",
+        "Nutrition riche la nuit",
+        "Huile marocaine précieuse"
+      ]
+    },
+    {
+      "id": "argan-body-milk",
+      "waMessage": "Bonjour Morocco Cosmetic ! Je suis intéressé(e) par le lait corporel à l'huile d'argan en gros ou en marque blanche.",
+      "title": "Lait corporel à l'huile d'argan",
+      "description": "Un lait corporel léger et fluide à l'huile d'argan marocaine et à l'eau de fleur d'oranger, qui hydrate la peau après la douche et pénètre en quelques secondes. Nous le fournissons en flacons pompe pour les marques et en vrac pour spas, hammams et hôtels, avec une version sans parfum pour peaux sensibles.",
+      "highlights": [
+        "Hydratation quotidienne",
+        "Absorption en quelques secondes",
+        "Adoucit les zones rugueuses"
+      ]
+    },
+    {
+      "id": "argan-oil-conditioner",
+      "waMessage": "Bonjour Morocco Cosmetic ! Je suis intéressé(e) par l'après-shampooing à l'huile d'argan en gros ou en marque blanche.",
+      "title": "Après-shampooing à l'huile d'argan",
+      "description": "Un après-shampooing à rincer à l'huile d'argan marocaine qui démêle, discipline les frisottis et laisse les cheveux secs, colorés ou bouclés doux et brillants. Nous produisons aussi le shampooing et l'huile capillaire à l'argan assortis pour compléter votre gamme, en formats salon et détail.",
+      "highlights": [
+        "Démêlage facile",
+        "Moins de frisottis, plus de brillance",
+        "Cheveux secs, colorés et bouclés"
+      ]
+    },
+    {
+      "id": "taliouine-saffron",
+      "waMessage": "Bonjour Morocco Cosmetic ! Je suis intéressé(e) par le safran de Taliouine en gros ou en marque blanche.",
+      "title": "Safran marocain de Taliouine",
+      "description": "Pistils de safran pur (stigmates de Crocus sativus) cueillis à la main à Taliouine, en vrac ou en pots à votre marque pour la cuisine, le thé et la cosmétique. La qualité s'évalue par le pouvoir colorant (crocine), l'amertume (picrocrocine) et l'arôme (safranal) selon la norme ISO 3632. Au-delà de la cuisine et du thé, le safran s'infuse dans des huiles et des eaux pour des masques éclat, crèmes et savons.",
+      "highlights": [
+        "Stigmates 100 % purs",
+        "Origine protégée",
+        "Couleur et arôme intenses"
+      ]
+    },
+    {
+      "id": "moroccan-kohl",
+      "waMessage": "Bonjour Morocco Cosmetic ! Je suis intéressé(e) par le khôl marocain en gros ou en marque blanche.",
+      "title": "Khôl marocain traditionnel (sans plomb)",
+      "description": "Une poudre de khôl noire et très fine inspirée de la tradition marocaine, à la formule sans plomb, livrée en vrac, en pots mkahla traditionnels ou en applicateurs modernes. Nous fournissons la poudre en vrac pour les marques et en formats finis à votre marque : pots traditionnels avec applicateur, flacons en verre ou coffrets.",
+      "highlights": [
+        "Noir profond",
+        "Formule sans plomb",
+        "Rituel marocain authentique"
+      ]
+    },
+    {
+      "id": "argan-foot-scrub",
+      "waMessage": "Bonjour Morocco Cosmetic ! Je suis intéressé(e) par le gommage pieds argan & menthe en gros ou en marque blanche.",
+      "title": "Gommage pieds argan & menthe",
+      "description": "Un gommage exfoliant pour les pieds au sel, à la poudre de noyau d'abricot, à l'huile d'argan et à la menthe poivrée, qui lisse les talons rugueux et laisse les pieds doux et frais. Très demandé pour les menus spa et pédicure, les kits hammam et les gammes soin des pieds. Parfum, grain et pot s'adaptent à votre marque.",
+      "highlights": [
+        "Lisse les talons rugueux",
+        "Adoucit grâce à l'argan",
+        "Menthe rafraîchissante"
+      ]
+    },
+    {
+      "id": "argan-lip-balm",
+      "waMessage": "Bonjour Morocco Cosmetic ! Je suis intéressé(e) par le baume à lèvres à l'huile d'argan en gros ou en marque blanche.",
+      "title": "Baume à lèvres à l'huile d'argan",
+      "description": "Un baume à lèvres nourrissant à l'huile d'argan marocaine, à la cire d'abeille et au beurre de karité, qui adoucit et protège les lèvres sèches et gercées. Très apprécié en produit d'appoint en caisse, en coffret cadeau et en produit d'accueil hôtelier, c'est aussi un premier produit simple pour une nouvelle marque blanche.",
+      "highlights": [
+        "Apaise les lèvres gercées",
+        "Film protecteur léger",
+        "Doux, non collant"
+      ]
     }
   ]
 }

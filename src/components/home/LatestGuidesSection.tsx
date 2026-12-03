@@ -63,7 +63,7 @@ export default function LatestGuidesSection({
             >
               <Link
                 href={localizedPath(`/blog/${post.slug}`, locale)}
-                className="relative aspect-[16/10] w-full overflow-hidden bg-muted block"
+                className="relative aspect-square w-full overflow-hidden bg-muted block"
               >
                 <Image
                   src={post.image}

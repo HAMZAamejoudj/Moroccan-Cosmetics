@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { SiteLocale } from "@/i18n/locale";
 import { canonicalUrl, siteConfig } from "@/config/siteConfig";
 import { getProductBySlug } from "@/lib/products";
+import { siteImages } from "@/config/siteImages";
 import { buildLocalizedMetadata } from "@/lib/localizedMetadata";
 import { hreflangLocalesForPath } from "@/lib/localeCatalog";
 import { canonicalUrlForLocale } from "@/lib/localePaths";
@@ -15,7 +16,8 @@ export function buildProductMetadata(slug: string, locale: SiteLocale): Metadata
   const product = getProductBySlug(slug, locale) ?? en;
   const logicalPath = `/products/${slug}`;
   const url = canonicalUrlForLocale(logicalPath, locale);
-  const imageUrl = canonicalUrl(product.image.src);
+  const ogImage = product.image ?? siteImages.heroHome;
+  const imageUrl = canonicalUrl(ogImage.src);
   const title = product.seoTitle;
   const description = product.seoDescription;
 
@@ -38,8 +40,8 @@ export function buildProductMetadata(slug: string, locale: SiteLocale): Metadata
       images: [
         {
           url: imageUrl,
-          width: product.image.width || 1200,
-          height: product.image.height || 800,
+          width: ogImage.width || 1200,
+          height: ogImage.height || 800,
           alt: product.title,
         },
       ],

@@ -21,7 +21,7 @@ export default function ProductDetailPageView({ slug, locale }: Props) {
 
   const related = getRelatedProducts(slug, locale, 3);
   const pageUrl = canonicalUrlForLocale(`/products/${slug}`, locale);
-  const imageUrl = canonicalUrl(product.image.src);
+  const imageUrl = product.image ? canonicalUrl(product.image.src) : undefined;
 
   const productJsonLd = buildProductSchema({
     name: product.title,

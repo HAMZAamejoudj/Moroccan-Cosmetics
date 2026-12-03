@@ -2,7 +2,11 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Fragment } from "react";
+import { Fragment, useState } from "react";
+import HeroTypewriter from "@/components/home/HeroTypewriter";
+import HeroSlider from "@/components/home/HeroSlider";
+import HeroSlideContent, { type HeroSlideCopy } from "@/components/home/HeroSlideContent";
+import { siteImages } from "@/config/siteImages";
 import type { SiteLocale } from "@/i18n/locale";
 import type enHomePage from "@/i18n/locales/en/homePage.json";
 import type enHome from "@/i18n/locales/en/home.json";
@@ -49,6 +53,16 @@ const CATALOG_IMAGES = [
   homeImages.nilaPowder,
   homeImages.sidrPowder,
   homeImages.akerFassi,
+  siteImages.catalog.orangeBlossomShowerGel,
+  siteImages.catalog.arganFaceSerumOil,
+  siteImages.catalog.arganAntiAgingCream,
+  siteImages.catalog.pricklyPearAntiWrinkleCream,
+  siteImages.catalog.arganBodyMilk,
+  siteImages.catalog.arganOilConditioner,
+  siteImages.catalog.taliouineSaffron,
+  siteImages.catalog.moroccanKohl,
+  siteImages.catalog.arganFootScrub,
+  siteImages.catalog.arganLipBalm,
 ] as const;
 
 const CATALOG_SLUGS = [
@@ -61,6 +75,16 @@ const CATALOG_SLUGS = [
   "nila-powder",
   "sidr-powder",
   "aker-fassi",
+  "orange-blossom-shower-gel",
+  "argan-face-serum-oil",
+  "argan-anti-aging-cream",
+  "prickly-pear-anti-wrinkle-cream",
+  "argan-body-milk",
+  "argan-oil-conditioner",
+  "taliouine-saffron",
+  "moroccan-kohl",
+  "argan-foot-scrub",
+  "argan-lip-balm",
 ] as const;
 
 const DOC_ICONS = [ClipboardList, ShieldCheck, FileCheck, BadgeCheck, Receipt] as const;
@@ -91,9 +115,9 @@ function HeroTrustPoints({
   }
 
   return (
-    <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-3.5 mb-8">
+    <ul className="grid grid-cols-1 sm:grid-cols-2 justify-items-center gap-x-4 gap-y-3.5 mb-8">
       {points.map(({ text, icon: Icon }) => (
-        <li key={text} className="flex items-center gap-2.5 text-sm text-[#4a3d32]">
+        <li key={text} className="flex items-center gap-2.5 text-sm font-semibold text-[#2f261d]">
           <Icon className="w-4 h-4 text-rose shrink-0" strokeWidth={2} />
           <span>{text}</span>
         </li>
@@ -121,6 +145,7 @@ export default function HomePageContent({
 }) {
   const faqItems = getHomeFaqItems(t);
   const flipArrow = locale === "ar";
+  const [heroSlide, setHeroSlide] = useState(0);
   const whatsappUrl = getWhatsAppUrl();
 
   const bulkTrust =
@@ -135,7 +160,8 @@ export default function HomePageContent({
   const catalogProductCards = t.catalogProducts.map((product, i) => ({
     ...product,
     slug: CATALOG_SLUGS[i],
-    image: CATALOG_IMAGES[i],
+    // New products have no photo yet: the card shows a placeholder.
+    image: CATALOG_IMAGES[i] as (typeof CATALOG_IMAGES)[number] | undefined,
   }));
 
   const orderSteps = t.orderSteps.map((step, i) => ({
@@ -151,74 +177,170 @@ export default function HomePageContent({
     return { ...doc, title, icon: DOC_ICONS[i] };
   });
 
+  const heroAltSlides: HeroSlideCopy[] =
+    locale === "fr"
+      ? [
+          {
+            eyebrow: "Vrac · Direct usine",
+            title: "Huile d'argan et ingrédients marocains",
+            accent: "du bidon de 5 L à l'IBC de 1 000 L",
+            text: "Huile d'argan pressée à froid, huile de figue de Barbarie, eaux florales, savon noir et argiles, conditionnés en bidons, fûts et IBC, avec COA par lot et documents d'export.",
+            points: ["5 L · 25 L · 200 L · IBC 1 000 L", "COA et FDS par lot", "Échantillons avant commande"],
+            primary: { label: "Demander les prix en gros", href: localizedPathForLocale("/contact", locale) },
+            secondary: { label: "Voir les produits", href: localizedPathForLocale("/products", locale) },
+          },
+          {
+            eyebrow: "De l'arganier à votre marque",
+            title: "Votre propre marque de cosmétiques marocains",
+            accent: "en marque blanche dès 50 pièces",
+            text: "Choisissez vos produits, flacons et étiquettes. Nous formulons, remplissons et emballons à Marrakech, prêts à vendre sous votre nom.",
+            points: ["MOQ dès 50 pièces", "Formules et parfums sur mesure", "Étiquettes, étuis et coffrets"],
+            primary: { label: "Lancer ma marque blanche", href: localizedPathForLocale("/private-label-moroccan-cosmetics", locale) },
+            secondary: { label: tNav.chatWhatsApp, href: whatsappUrl, external: true },
+          },
+        ]
+      : locale === "ar"
+        ? [
+            {
+              eyebrow: "بالجملة · مباشرة من المصنع",
+              title: "زيت الأركان والمكونات المغربية",
+              accent: "من عبوة 5 لتر إلى حاوية 1000 لتر",
+              text: "زيت أركان معصور على البارد، زيت التين الشوكي، المياه الزهرية، الصابون البلدي والطين، معبأة في عبوات وبراميل وحاويات IBC، مع شهادة تحليل لكل دفعة ووثائق التصدير.",
+              points: ["5 لتر · 25 لتر · 200 لتر · IBC 1000 لتر", "COA وMSDS لكل دفعة", "عينات قبل الطلب"],
+              primary: { label: "اطلبوا أسعار الجملة", href: localizedPathForLocale("/contact", locale) },
+              secondary: { label: "تصفح المنتجات", href: localizedPathForLocale("/products", locale) },
+            },
+            {
+              eyebrow: "من شجرة الأركان إلى علامتكم",
+              title: "علامتكم الخاصة لمستحضرات التجميل المغربية",
+              accent: "بالعلامة الخاصة ابتداءً من 50 قطعة",
+              text: "اختاروا منتجاتكم وعبواتكم وملصقاتكم، ونحن نركّب ونعبّئ ونغلّف في مراكش، جاهزة للبيع باسمكم.",
+              points: ["حد أدنى من 50 قطعة", "تركيبات وروائح حسب الطلب", "ملصقات وعلب وهدايا"],
+              primary: { label: "أطلقوا علامتكم الخاصة", href: localizedPathForLocale("/private-label-moroccan-cosmetics", locale) },
+              secondary: { label: tNav.chatWhatsApp, href: whatsappUrl, external: true },
+            },
+          ]
+        : [
+            {
+              eyebrow: "Bulk supply · Factory-direct",
+              title: "Bulk Argan Oil & Moroccan Ingredients",
+              accent: "From 5 L Jerrycans to 1,000 L IBC",
+              text: "Cold-pressed argan oil, prickly pear seed oil, floral waters, black soap and clays packed in jerrycans, drums and IBC containers, with a COA per batch and export documents.",
+              points: ["5 L · 25 L · 200 L · 1,000 L IBC", "COA & MSDS per batch", "Samples before ordering"],
+              primary: { label: "Request Bulk Pricing", href: localizedPathForLocale("/contact", locale) },
+              secondary: { label: "View Products", href: localizedPathForLocale("/products", locale) },
+            },
+            {
+              eyebrow: "From the argan tree to your brand",
+              title: "Your Own Moroccan Cosmetics Brand",
+              accent: "Private Label from 50 Pieces",
+              text: "Choose your products, bottles and labels. We formulate, fill and pack in Marrakech, ready to sell under your name.",
+              points: ["MOQ from 50 pieces", "Custom formulas & scents", "Labels, boxes & gift sets"],
+              primary: { label: "Start Your Private Label", href: localizedPathForLocale("/private-label-moroccan-cosmetics", locale) },
+              secondary: { label: tNav.chatWhatsApp, href: whatsappUrl, external: true },
+            },
+          ];
+
   return (
     <main>
       <section
         id="home"
         className="relative min-h-[100svh] flex flex-col justify-center pt-28 pb-14 md:pt-32 md:pb-16 overflow-hidden"
       >
-        <div className="absolute inset-0 z-0">
-          <Image
-            src={homeImages.hero.src}
-            alt={homeImages.hero.alt}
-            fill
-            priority
-            sizes="100vw"
-            className="object-cover object-[72%_center] md:object-center"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#3d2e22]/45 via-[#8b7355]/15 to-transparent" />
-        </div>
+        <HeroSlider
+          active={heroSlide}
+          onChange={setHeroSlide}
+          dotLabel={(n) =>
+            locale === "fr" ? `Afficher la diapositive ${n}` : locale === "ar" ? `عرض الشريحة ${n}` : `Show slide ${n}`
+          }
+          slides={[
+            {
+              src: homeImages.hero.src,
+              alt: homeImages.hero.alt,
+              position: "center",
+              caption:
+                locale === "fr" ? "Flaconnage en marque blanche" : locale === "ar" ? "تعبئة بالعلامة الخاصة" : "Private label bottling",
+            },
+            {
+              src: siteImages.heroSlides.bulkSupply.src,
+              alt: siteImages.heroSlides.bulkSupply.alt,
+              position: "center",
+              caption:
+                locale === "fr" ? "Vrac : bidons de 5 L à IBC de 1 000 L" : locale === "ar" ? "بالجملة: من 5 لتر إلى حاويات 1000 لتر" : "Bulk supply: 5 L jerrycans to 1,000 L IBC",
+            },
+            {
+              src: siteImages.heroSlides.arganTree.src,
+              alt: siteImages.heroSlides.arganTree.alt,
+              position: "center 65%",
+              caption:
+                locale === "fr" ? "De l'arganier à votre marque" : locale === "ar" ? "من شجرة الأركان إلى علامتكم" : "From the argan tree to your brand",
+            },
+          ]}
+        />
 
         <div className="relative z-10 w-full px-4 sm:px-6 lg:px-10 xl:px-14 2xl:px-20">
           <div className="home-hero-card-slot relative isolate">
             <div
-              className="pointer-events-none absolute -top-10 -left-8 z-0 h-40 w-40 rounded-full bg-[#f5ead8]/55 blur-[48px] md:-top-12 md:-left-10 md:h-52 md:w-52 md:blur-[64px]"
+              className="pointer-events-none absolute -top-10 -left-8 z-0 h-40 w-40 rounded-full bg-[#f5ead8]/30 blur-[48px] md:-top-12 md:-left-10 md:h-52 md:w-52 md:blur-[64px]"
               aria-hidden
             />
             <div
-              className="pointer-events-none absolute -top-2 left-8 z-0 h-24 w-[85%] rounded-[2rem] bg-[#e8dcc8]/35 blur-2xl md:blur-3xl"
+              className="pointer-events-none absolute -top-2 left-8 z-0 h-24 w-[85%] rounded-[2rem] bg-[#e8dcc8]/20 blur-2xl md:blur-3xl"
               aria-hidden
             />
             <div
               className="pointer-events-none absolute inset-0 -z-10 rounded-[2rem] shadow-[0_0_70px_20px_rgba(210,190,160,0.35)]"
               aria-hidden
             />
-            <div className="home-hero-card relative z-10 rounded-3xl bg-[#ebe4d8]/88 backdrop-blur-md text-[#2c241c] p-7 md:p-10 border border-[#c9b896]/55 shadow-[0_24px_55px_-18px_rgba(60,48,36,0.35)]">
-            <p className="text-[11px] tracking-[0.18em] uppercase font-semibold text-[#6b5a48] mb-4">
+            <div className="home-hero-card hero-card-enter relative z-10 rounded-3xl bg-[#f3ede4]/55 backdrop-blur-[6px] text-[#2c241c] p-7 md:p-10 border border-[#c9b896]/55 shadow-[0_24px_55px_-18px_rgba(60,48,36,0.35)]">
+            <div key={heroSlide} className="hero-slide-content">
+            {heroSlide === 0 ? (
+            <>
+            <p className="text-[11px] tracking-[0.18em] uppercase font-bold text-[#4a3c2e] mb-4">
               {t.heroEyebrow}
             </p>
             <h1 className="text-3xl md:text-4xl lg:text-[2.75rem] font-serif font-bold tracking-tight leading-[1.15] mb-5 text-[#2a2218]">
               {t.heroTitle}{" "}
-              <span className="text-rose">{t.heroTitleAccent}</span>
+              <span className="sr-only">{t.heroTitleAccent}</span>
+              <HeroTypewriter
+                className="hero-accent block min-h-[1.15em]"
+                phrases={
+                  locale === "fr"
+                    ? [t.heroTitleAccent, "vrac pour vos formules", "marque blanche à votre nom"]
+                    : locale === "ar"
+                      ? [t.heroTitleAccent, "للسبا والفنادق", "لعلامتكم التجارية"]
+                      : [t.heroTitleAccent, "Bulk Supply", "Spas & Hotels", "Your Own Brand"]
+                }
+              />
             </h1>
-            <p className="text-sm md:text-base text-[#4a3f35] leading-relaxed mb-4 font-light">
+            <p className="text-sm md:text-base text-[#2f261d] leading-relaxed mb-4 font-medium">
               {t.heroIntro}
             </p>
-            <div className="flex flex-wrap items-center gap-1.5 mb-6 text-xs text-[#3d2e22]">
-              <span className="font-semibold text-rose self-center me-1">
+            <div className="flex flex-wrap items-center justify-center gap-1.5 mb-6 text-xs text-[#3d2e22]">
+              <span className="font-bold text-[#9c3d2e] self-center me-1">
                 {locale === "fr" ? "Produits phares :" : locale === "ar" ? "أبرز المنتجات:" : "Flagship:"}
               </span>
               <Link
                 href={localizedPathForLocale("/products/argan-oil", locale)}
-                className="px-2.5 py-1 rounded-full bg-white/75 hover:bg-white border border-[#c9b896]/60 transition-colors font-medium hover:text-rose shadow-2xs"
+                className="px-2.5 py-1 rounded-full bg-white/75 hover:bg-white border border-[#c9b896]/60 transition-colors font-semibold hover:text-rose shadow-2xs"
               >
                 {locale === "fr" ? "Huile d'Argan" : locale === "ar" ? "زيت الأركان" : "Argan Oil"}
               </Link>
               <Link
                 href={localizedPathForLocale("/products/prickly-pear", locale)}
-                className="px-2.5 py-1 rounded-full bg-white/75 hover:bg-white border border-[#c9b896]/60 transition-colors font-medium hover:text-rose shadow-2xs"
+                className="px-2.5 py-1 rounded-full bg-white/75 hover:bg-white border border-[#c9b896]/60 transition-colors font-semibold hover:text-rose shadow-2xs"
               >
                 {locale === "fr" ? "Figue de Barbarie" : locale === "ar" ? "التين الشوكي" : "Prickly Pear"}
               </Link>
               <Link
                 href={localizedPathForLocale("/products/black-soap", locale)}
-                className="px-2.5 py-1 rounded-full bg-white/75 hover:bg-white border border-[#c9b896]/60 transition-colors font-medium hover:text-rose shadow-2xs"
+                className="px-2.5 py-1 rounded-full bg-white/75 hover:bg-white border border-[#c9b896]/60 transition-colors font-semibold hover:text-rose shadow-2xs"
               >
                 {locale === "fr" ? "Savon Noir" : locale === "ar" ? "الصابون البلدي" : "Black Soap"}
               </Link>
               <Link
                 href={localizedPathForLocale("/products/ghassoul-clay", locale)}
-                className="px-2.5 py-1 rounded-full bg-white/75 hover:bg-white border border-[#c9b896]/60 transition-colors font-medium hover:text-rose shadow-2xs"
+                className="px-2.5 py-1 rounded-full bg-white/75 hover:bg-white border border-[#c9b896]/60 transition-colors font-semibold hover:text-rose shadow-2xs"
               >
                 {locale === "fr" ? "Ghassoul" : locale === "ar" ? "طين الغاسول" : "Ghassoul Clay"}
               </Link>
@@ -229,7 +351,7 @@ export default function HomePageContent({
               bulkLabel={bulkTrust}
               exportLabel={exportTrust}
             />
-            <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
+            <div className="flex flex-col sm:flex-row sm:justify-center gap-3 w-full">
               <Link
                 href={localizedPathForLocale("/contact", locale)}
                 className="inline-flex items-center justify-center gap-2 h-11 px-6 rounded-full bg-rose text-white hover:bg-rose-dark shadow-lg hover:shadow-rose/30 font-semibold text-sm transition-all duration-300 btn-glow"
@@ -245,6 +367,16 @@ export default function HomePageContent({
               >
                 {tNav.chatWhatsApp}
               </a>
+            </div>
+            </>
+            ) : (
+              <>
+                <h1 className="sr-only">
+                  {t.heroTitle} {t.heroTitleAccent}
+                </h1>
+                <HeroSlideContent copy={heroAltSlides[heroSlide - 1]} flipArrow={flipArrow} />
+              </>
+            )}
             </div>
             </div>
           </div>
@@ -273,14 +405,20 @@ export default function HomePageContent({
                   className="flex flex-col h-full rounded-2xl bg-card border border-border shadow-sm overflow-hidden card-lift hover:shadow-md hover:border-rose/20 transition-all duration-200 group"
                 >
                   <Link href={productUrl} className="block overflow-hidden">
-                    <Image
-                      src={image.src}
-                      alt={image.alt}
-                      width={image.width}
-                      height={image.height}
-                      loading="lazy"
-                      className="w-full h-auto object-cover aspect-square group-hover:scale-104 transition-transform duration-500"
-                    />
+                    {image ? (
+                      <Image
+                        src={image.src}
+                        alt={image.alt}
+                        width={image.width}
+                        height={image.height}
+                        loading="lazy"
+                        className="w-full h-auto object-cover aspect-square group-hover:scale-104 transition-transform duration-500"
+                      />
+                    ) : (
+                      <span className="flex aspect-square w-full items-center justify-center bg-muted text-sm font-light text-muted-foreground/60">
+                        {locale === "fr" ? "Photo bientôt disponible" : locale === "ar" ? "الصورة قريباً" : "Photo coming soon"}
+                      </span>
+                    )}
                   </Link>
                   <div className="p-6 flex flex-col flex-grow">
                     <Link href={productUrl}>
